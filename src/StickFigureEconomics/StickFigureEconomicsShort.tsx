@@ -162,7 +162,7 @@ const SceneRenderer: React.FC<{
         />
       </AbsoluteFill>
 
-      {/* Viral Tag (왼쪽 상단, 형광초록, 영어) */}
+      {/* Viral Tag (왼쪽 상단, 형광초록) */}
       {viralTag && (
         <div
           style={{
@@ -180,9 +180,10 @@ const SceneRenderer: React.FC<{
               borderRadius: 10,
               fontSize: 42,
               fontWeight: 900,
+              fontFamily: "'GmarketSans', 'Bebas Neue', 'Impact', sans-serif",
               color: "#000",
               textShadow: "0 1px 2px rgba(255,255,255,0.3)",
-              letterSpacing: "-0.5px",
+              letterSpacing: "1px",
               textTransform: "uppercase",
             }}
           >
@@ -191,7 +192,7 @@ const SceneRenderer: React.FC<{
         </div>
       )}
 
-      {/* 한글 자막 (하단, 지마켓산스) - TTS 문장별로 표시 */}
+      {/* 한글 자막 (하단, 흰색 텍스트 + 검은 배경 박스) */}
       {subtitle && (
         <div
           style={{
@@ -201,18 +202,22 @@ const SceneRenderer: React.FC<{
             right: 30,
             textAlign: "center",
             opacity: subtitleOpacity,
+            display: "flex",
+            justifyContent: "center",
           }}
         >
           <div
             style={{
-              fontSize: 48,
+              fontSize: 44,
               fontFamily: "'GmarketSans', 'GmarketSansMedium', sans-serif",
-              fontWeight: 500,
-              color: "white",
-              textShadow: "0 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)",
+              fontWeight: 700,
+              color: "#FFFFFF",
+              backgroundColor: "rgba(0, 0, 0, 0.85)",
+              padding: "16px 28px",
+              borderRadius: 8,
               lineHeight: 1.5,
-              padding: "0 10px",
               wordBreak: "keep-all",
+              maxWidth: "90%",
             }}
           >
             {subtitle}
